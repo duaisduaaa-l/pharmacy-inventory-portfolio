@@ -5,12 +5,19 @@ makes and prints **bills**, warns about **expiry and low stock**, tracks what is
 **audit trail** of who did what. It is designed for a single business (an owner and a few staff on desktops and phones),
 so it is deliberately simple to run: one Django app, one PostgreSQL database, no sign-up, no subscriptions.
 
-> **How this was built:** this project was built **AI-assisted** (with Anthropic's Claude Code as a pair programmer). The requirements, the business
-> rules and the review were done by a person; the AI helped write and test the code. The automated tests, the browser checks in `tools/` and the
-> written security and backup guides are part of the project so the result can be verified rather than trusted.
+> **Author:** Kritika Dua. Built for a real pharmacy client and deployed live in December 2026.
 >
-> **Demo:** there is no hosted demo. Run it on your own computer with fake sample data: see
-> [Try it with demo data](#try-it-with-demo-data). Everything in this repository (names, phone numbers, emails, stock, prices) is made up.
+> **How this was built:** AI-assisted (Anthropic's Claude Code as a pair programmer). The requirements, business rules and review were mine;
+> the AI helped write and test the code. The 764 automated tests, the browser checks in `tools/` and the written security and backup guides
+> are included so the result can be verified rather than trusted. I also set up and run the production server myself (Linux VPS, Nginx,
+> Gunicorn, HTTPS, firewall, encrypted off-site backups, email).
+>
+> **About this repository:** this is a cleaned copy of the real project, published with sample data only, so the commit history starts here.
+> The original repository (client name, domain and history) is private. Everything in this repository (names, phone numbers, emails, stock,
+> prices) is made up.
+>
+> **Live demo (sample data):** https://claude.ai/artifact/49eLQeWL172p3DuMxXH8Ee (front-end only). To run the full app, see
+> [Try it with demo data](#try-it-with-demo-data).
 
 | Dashboard | New Bill |
 |---|---|
