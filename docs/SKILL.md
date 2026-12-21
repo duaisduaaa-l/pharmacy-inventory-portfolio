@@ -9,7 +9,7 @@ description: Use when working on this Django inventory and billing project for a
 Built for one small pharmacy. Roles: Owner and Receptionist. No multi-tenancy, sign-up or payment gateway. Money is `DecimalField` (2 decimals).
 
 ## Everyday commands
-- Run: `python manage.py runserver` (needs `.env`; copy `.env.example`, set `SECRET_KEY` and `DATABASE_URL`; PostgreSQL only, see README.md).
+- Run: `python manage.py runserver` (needs `.env`; copy `.env.example`, set `SECRET_KEY` and `DATABASE_URL`; PostgreSQL only, see docs/RUN_LOCALLY.md).
 - Test: `python manage.py test` (764 tests; PostgreSQL only, the database user needs `CREATEDB`).
 - Deploy check: `python manage.py check --deploy`.
 - Demo data: `python manage.py seed_demo` (fake data, demo mode only).

@@ -46,7 +46,7 @@ Money uses `DecimalField` with 2 decimal places.
 
 ## Run, test, deploy
 1. `python -m venv .venv` then activate it, `pip install -r requirements.lock`.
-2. Install PostgreSQL 16 and create a local database and user (README.md, "Run it on your computer"). Copy `.env.example`
+2. Install PostgreSQL 16 and create a local database and user (docs/RUN_LOCALLY.md, "Windows setup"). Copy `.env.example`
    to `.env`, set a real `SECRET_KEY` and your `DATABASE_URL` (required), then `python manage.py migrate` and `python manage.py runserver`.
 3. Tests: `python manage.py test` (764 tests pass on PostgreSQL 16; the database user needs `CREATEDB`).
 4. Backup and restore: `backup_db` and `restore_db` (verified on PostgreSQL: bills, totals, counter and stock match).
