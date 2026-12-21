@@ -1,5 +1,10 @@
 # Pharmacy Inventory & Billing
 
+## Built, deployed and run by Kritika Dua
+**AI-assisted code (Claude Code), but the production deployment is mine:** Linux VPS, Nginx, HTTPS, firewall, encrypted off-site backups, email and monitoring, live for a real client.
+
+**Cleaned public copy with sample data only. The original repository (client details and history) is private.**
+
 Web app that runs a small pharmacy: **stock by batch, billing, expiry alerts, dealer dues and an audit log**.
 Built for a real client and **live in production** (Dec 2026). Built by **Kritika Dua**, AI-assisted (Claude Code).
 
