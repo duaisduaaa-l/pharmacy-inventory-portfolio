@@ -1,0 +1,12 @@
+{
+  "name": "store-app-dev-tools",
+  "private": true,
+  "description": "Dev-only checks that are run by hand. Nothing here is part of the app or of the server.",
+  "scripts": {
+    "xss-check": "node xss_browser_check.js",
+    "systems-check": "node systems_browser_check.js"
+  },
+  "devDependencies": {
+    "playwright-core": "1.49.1"
+  }
+}

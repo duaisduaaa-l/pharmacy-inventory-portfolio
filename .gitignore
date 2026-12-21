@@ -1,0 +1,45 @@
+# --- Secrets and local settings (NEVER commit these) ---
+.env
+# every variant: .env.production, .env.local, .env.bak ... (only the dummy .env.example is tracked)
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+
+# --- Database dumps and backups, wherever they are saved ---
+*.sql
+*.dump
+*.json.gz
+*.json.gz.enc
+*.tar.gz
+
+# --- Python / Django ---
+.venv/
+__pycache__/
+*.pyc
+# Leftovers from early versions that used SQLite. The app no longer uses SQLite; these lines only stop an old file
+# from being committed by mistake.
+db.sqlite3
+*.sqlite3
+*.log
+*.log.*
+# (the rotating log makes app.log.1, app.log.2 ...)
+staticfiles/
+media/
+backups/
+node_modules/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Local-only files ---
+logs/
+/reference/
+/CLAUDE.md

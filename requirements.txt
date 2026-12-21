@@ -1,0 +1,12 @@
+# Python packages for the project. Install with: pip install -r requirements.txt
+# Only free, open-source libraries. Keep this list short.
+
+Django>=5.2,<5.3                 # web framework (5.2 is the LTS release)
+djangorestframework>=3.16,<4     # JSON API on top of Django
+psycopg[binary]>=3.2             # PostgreSQL driver (PostgreSQL is the only supported database)
+django-environ>=0.12             # reads settings from the .env file
+whitenoise>=6.9                  # serves static files in production
+gunicorn>=23; sys_platform != "win32"   # production web server (Linux only)
+cryptography>=44                 # locks the weekly backup e-mail (AES-256-GCM, see core/backup_crypto.py)
+openpyxl>=3.1                    # reads .xlsx files for the import feature
+Pillow>=11                       # needed for the profile photo (ImageField)
